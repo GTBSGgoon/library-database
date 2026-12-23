@@ -5,4 +5,3 @@
 
 ## 2. Реляционная схема базы данных
 ![Реляционная схема](Screenshot_3.png)
-LGGTBSGTBGSB!HBLDM
